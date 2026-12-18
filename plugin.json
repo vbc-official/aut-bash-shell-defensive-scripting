@@ -1,0 +1,17 @@
+{
+  "name": "aut-bash-shell-defensive-scripting",
+  "displayName": "Defensive Bash Scripting with Strict Mode and Safe Quoting (Viết script Bash phòng thủ với Strict Mode và trích dẫn biến an toàn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-bash-shell-defensive-scripting",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Defensive Bash Scripting with Strict Mode and Safe Quoting | Viết script Bash phòng thủ với Strict Mode và trích dẫn biến an toàn - Viết Bash script chuẩn production với xử lý lỗi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-bash-shell-defensive-scripting (Viết script Bash phòng thủ với Strict Mode và trích dẫn biến an toàn) to my current task",
+    "Validate inputs and checklist for aut-bash-shell-defensive-scripting"
+  ]
+}
